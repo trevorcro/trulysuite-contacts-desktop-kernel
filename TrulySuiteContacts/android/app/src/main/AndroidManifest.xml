@@ -43,8 +43,9 @@
          trulysuite.com simply go, and say so when they fail. -->
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" tools:node="remove" />
     <application
-        android:label="Truly Suite Contacts"
+        android:label="Contacts Mgmt by Truly Suite"
         android:name="${applicationName}"
+        android:hasFragileUserData="true"
         android:icon="@mipmap/ic_launcher">
         <activity android:screenOrientation="portrait"
             android:name=".MainActivity"
